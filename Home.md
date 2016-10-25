@@ -6,10 +6,15 @@ Version 1
 Group 10:
 
 Kate Watkins
+
 Andy Hine
+
 Dewi Kharismawati
+
 Alex Wilhelm
+
 Assia Hardiman
+
 Wei Xian Low
 
 GitHub: [https://github.com/Ahine/SWE_Group10](https://github.com/Ahine/SWE_Group10)
