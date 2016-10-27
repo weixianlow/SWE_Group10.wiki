@@ -6,20 +6,24 @@ Date: 10/27/2016: 2:00-3:15pm
 ## Overview of Sprint Requirements:
 The main goals of this weeks sprint are as follows:
 1. General
+
 * Sprint documentation 
 * Complete Setup of Deployment Environment
 * Organize GitHub Repo
 
 2. Database
+
 * Finalize ERD
 * Database Creation SQL
 * Implement DB, seed data for development
 
 3. User Interface
+
 * Complete design of the user interface (all screens)
 * Complete design of the information architecture
 
 4. Testing and Documentation
+
 * Build tests for data insertion, updating, and deletion
 * Regression Testing
 
