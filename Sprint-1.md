@@ -31,7 +31,7 @@ For our meeting, we decided to tackle these tasks as follows:
 
 #Database
 
-
+Andy Hine - Finalize ERD, research MongoDB and create the initial database
 
 #UI
 The beginnings of our UI development will be handled by Alex Wilhelm, his goals are as follows:
