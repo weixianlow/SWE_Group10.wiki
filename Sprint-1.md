@@ -50,6 +50,13 @@ The URL to connect to the database is https://cs4320.weixianlow.me
 
 A 'Hello World' page is then generated on the server and it's currently available on the URL. 
 
+Process connecting to server:
+
+1. Obtain .pem file from Instance Owner
+2. Convert .pem to .ppk file (depending on application you would use)
+3. Every connection to the server either through SSH/Putty or FileZilla will require the .ppk for authentication (No password will be needed). 
+4. Connect to server with user account ubuntu.
+
 
 
 
