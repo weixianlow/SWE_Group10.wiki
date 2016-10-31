@@ -22,7 +22,7 @@ The main goals of this weeks sprint are as follows:
 * Complete design of the user interface (all screens)
 * Complete design of the information architecture
 
-4. Testing and Documentation
+4. Testing and Documentation- Kate Watkins
 
 * Build tests for data insertion, updating, and deletion
 * Regression Testing
