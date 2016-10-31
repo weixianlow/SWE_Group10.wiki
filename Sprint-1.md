@@ -1,9 +1,9 @@
 # Sprint 1
 
 ## Group Meetings
-1. Date: 10/27/2016: 2:00-3:15pm
-   Location: W0013 Lafferre
-   Attendance: All
+1. *Date: 10/27/2016: 2:00-3:15pm
+*Location: W0013 Lafferre
+*Attendance: All
 
 2. Date: 10/30/2016: 7:00-9:00pm
    Location: W2003 Lafferre
