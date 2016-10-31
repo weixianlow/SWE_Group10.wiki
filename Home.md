@@ -1,20 +1,11 @@
-OCDX Research Project
-Version 1
+#OCDX Research Project
 
-17 October, 2016
-
-Group 10:
-
+##Group 10:
 Kate Watkins
-
 Andy Hine
-
 Dewi Kharismawati
-
 Alex Wilhelm
-
 Assia Hardiman
-
 Wei Xian Low
 
 GitHub: [https://github.com/Ahine/SWE_Group10](https://github.com/Ahine/SWE_Group10)
