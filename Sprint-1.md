@@ -21,7 +21,7 @@ The main goals of this weeks sprint are as follows:
 
 * Finalize ERD - Andy
 * Database Creation SQL - Andy
-* Implement DB, seed data for development Andy, Dewi
+* Implement DB, seed data for development Dewi, Wei Xian
 
 3. User Interface
 
@@ -30,8 +30,8 @@ The main goals of this weeks sprint are as follows:
 
 4. Testing and Documentation
 
-* Build tests for data insertion, updating, and deletion - Kate
-* Regression Testing - Kate
+* Build tests for data insertion, updating, and deletion - Kate, Assia
+* Regression Testing - Kate, Assia
 
 # Additional Documentation for Individual Tasks
 
