@@ -40,6 +40,18 @@ The beginnings of our UI development will be handled by Alex Wilhelm, his goals 
 * basic UI
 * folder structure
 
+#Deployment - Wei Xian Low
+
+The deployment of this web apps is created and deployed on Amazon Web Services (AWS) running on Ubuntu 14.04. A LAMP stack is installed on the server with mondoDB being used instead of mySQL. 
+
+Apache is then configured with the proper SSL certificate, forcing all connection to the server to be under HTTPS, ensuring a secure connection is maintained. 
+
+The URL to connect to the database is https://cs4320.weixianlow.me
+
+A 'Hello World' page is then generated on the server and it's currently available on the URL. 
+
+
+
 
 
 
