@@ -35,10 +35,11 @@ Andy Hine - Finalize ERD, research MongoDB and create the initial database
 
 #UI
 The beginnings of our UI development will be handled by Alex Wilhelm, his goals are as follows:
-* Finalize System Design for architecture/UI
+* Finalize System Design for architecture/UI (make changes in GD and change log in wiki)
 * package manager
 * basic UI
 * folder structure
+
 
 
 
