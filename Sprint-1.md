@@ -2,47 +2,45 @@
 
 ## Group Meetings
 1. Date: 10/27/2016: 2:00-3:15pm
+   Location: W0013 Lafferre
+   Attendance: All
 
 2. Date: 10/30/2016: 7:00-9:00pm
+   Location: W2003 Lafferre
+   Attendance: All
 
 ## Overview of Sprint Requirements:
 The main goals of this weeks sprint are as follows:
 1. General
 
-* Sprint documentation 
-* Complete Setup of Deployment Environment
-* Organize GitHub Repo
+* Sprint documentation - Everyone
+* Complete Setup of Deployment Environment - Wei Xian
+* Organize GitHub Repo - Wei Xian
 
 2. Database
 
-* Finalize ERD
-* Database Creation SQL
-* Implement DB, seed data for development
+* Finalize ERD - Andy
+* Database Creation SQL - Andy
+* Implement DB, seed data for development Andy, Dewi
 
 3. User Interface
 
-* Complete design of the user interface (all screens)
-* Complete design of the information architecture
+* Complete design of the user interface (all screens) - Alex
+* Complete design of the information architecture - Alex
 
-4. Testing and Documentation- Kate Watkins
+4. Testing and Documentation
 
-* Build tests for data insertion, updating, and deletion
-* Regression Testing
+* Build tests for data insertion, updating, and deletion - Kate
+* Regression Testing - Kate
 
-For our meeting, we decided to tackle these tasks as follows:
+# Additional Documentation for Individual Tasks
 
-#Database - Andy Hine
+## Database - Andy Hine
 
-The first step in this sprint was to finalize the system ERD. We will be using a MongoDB no-SQL database to implement this system, but a complete ERD helps everyone understand the complex relationships that are going on within the manifests and between the users. I completed this ERD and added it to our complete documentation.
+The first step in this sprint was to finalize the system ERD. We will be using a MongoDB no-SQL database to implement this system, but a complete ERD helps everyone understand the complex relationships that are going on within the manifests and between the users. I completed this ERD and added it to our complete documentation. Along with the ERD, I created a mock SQL database to further visualize content and variety of our data. These documents were pushed into the repository on 10/30.
 
-#UI
-The beginnings of our UI development will be handled by Alex Wilhelm, his goals are as follows:
-* Finalize System Design for architecture/UI (make changes in GD and change log in wiki)
-* package manager
-* basic UI
-* folder structure
 
-#Deployment - Wei Xian Low
+## Deployment - Wei Xian Low
 
 The deployment of this web apps is created and deployed on Amazon Web Services (AWS) running on Ubuntu 14.04. A LAMP (Linux, Apache2, mySQL (Replaced with mongoDB), pHp) stack is installed on the server with mondoDB being used instead of mySQL. 
 
