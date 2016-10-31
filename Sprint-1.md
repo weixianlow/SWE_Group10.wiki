@@ -29,9 +29,9 @@ The main goals of this weeks sprint are as follows:
 
 For our meeting, we decided to tackle these tasks as follows:
 
-#Database
+#Database - Andy Hine
 
-Andy Hine - Finalize ERD, research MongoDB and create the initial database
+The first step in this sprint was to finalize the system ERD. We will be using a MongoDB no-SQL database to implement this system, but a complete ERD helps everyone understand the complex relationships that are going on within the manifests and between the users. I completed this ERD and added it to our complete documentation.
 
 #UI
 The beginnings of our UI development will be handled by Alex Wilhelm, his goals are as follows:
