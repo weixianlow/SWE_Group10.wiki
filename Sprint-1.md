@@ -1,7 +1,9 @@
 # Sprint 1
 
-## Group Meeting
-Date: 10/27/2016: 2:00-3:15pm
+## Group Meetings
+1. Date: 10/27/2016: 2:00-3:15pm
+
+2. Date: 10/30/2016: 7:00-9:00pm
 
 ## Overview of Sprint Requirements:
 The main goals of this weeks sprint are as follows:
