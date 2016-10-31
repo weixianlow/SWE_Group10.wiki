@@ -42,11 +42,11 @@ The beginnings of our UI development will be handled by Alex Wilhelm, his goals 
 
 #Deployment - Wei Xian Low
 
-The deployment of this web apps is created and deployed on Amazon Web Services (AWS) running on Ubuntu 14.04. A LAMP stack is installed on the server with mondoDB being used instead of mySQL. 
+The deployment of this web apps is created and deployed on Amazon Web Services (AWS) running on Ubuntu 14.04. A LAMP (Linux, Apache2, mySQL (Replaced with mongoDB), pHp) stack is installed on the server with mondoDB being used instead of mySQL. 
 
-Apache is then configured with the proper SSL certificate, forcing all connection to the server to be under HTTPS, ensuring a secure connection is maintained. 
+Apache is then configured with the proper SSL certificate, forcing all connection to the server to be under HTTPS, ensuring a secure connection is maintained. The SSL certificate is then automatically renewed everyday using a cron job, to ensure the SSL is the latest.
 
-The URL to connect to the database is https://cs4320.weixianlow.me
+The URL to connect to the database is https://cs4320.weixianlow.me, there is also a testing subdomain (https://test.cs4320.weixianlow.me) to provide developers a place to test out the system without affecting the main working program. 
 
 A 'Hello World' page is then generated on the server and it's currently available on the URL. 
 
