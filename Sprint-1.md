@@ -11,6 +11,7 @@ Attendance: All
 
 ## Overview of Sprint Requirements:
 The main goals of this weeks sprint are as follows:
+
 1. General
 
 * Sprint documentation - Everyone
