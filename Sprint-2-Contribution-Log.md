@@ -1,6 +1,5 @@
 # Sprint 2 Contribution Log
 
-Format (example)
 
 ###11/6/2016 - Andy - Addressed feedback from Sprint 1 concerning organization and documentation.
 
