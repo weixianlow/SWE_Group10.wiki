@@ -2,7 +2,8 @@
 
 Format (example)
 
-###11/10/2016 - Andy - Created dis page
-* 11/10/2016 - Kate - Nice Job Andy!
+###11/6/2016 - Andy - Addressed feedback from Sprint 1 concerning organization and documentation.
+
+###11/10/2016 - Andy - Documented our plan for user account management and permissions.
 
 ###11/10/2016 - WeiXian - Updated entries on what I have perform and accomplished. 
