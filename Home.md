@@ -12,4 +12,4 @@ We will not be utilizing wikipages for this project. All documentation will be h
 
 Drive: [Complete Documentation](https://docs.google.com/document/d/1e2irHTJcWEgToEjwiwuSOv07rpBLbDFnYkPAGhWZrtI/edit?usp=sharing)
 
-Slack: [cs4320-10.slack.com](cs4320-10.slack.com)
+
