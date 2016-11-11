@@ -7,4 +7,8 @@
 
 ###11/10/2016 - WeiXian - Updated entries on what I have perform and accomplished. 
 
-###11/1012016 - Kate - Revised the testing documentation. 
+###11/10/2016 - Kate - Revised the testing documentation. 
+
+###11/10/2016 - Alex - Create all of the stub-calls
+                     - Screen shots of UI with documentation
+                     - Created Site Map
