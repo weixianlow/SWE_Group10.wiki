@@ -6,3 +6,5 @@
 ###11/10/2016 - Andy - Documented our plan for user account management and permissions.
 
 ###11/10/2016 - WeiXian - Updated entries on what I have perform and accomplished. 
+
+###11/1012016 - Kate - Revised the testing documentation. 
